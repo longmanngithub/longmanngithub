@@ -8,7 +8,7 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.1.5",
-    "prettier": "3.9.6"
+    "prettier": "3.10.3"
   },
   "dependencies": {
     "date-fns": "^4.4.0",
